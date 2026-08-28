@@ -1,29 +1,15 @@
-# Reviewer-Ready English Portfolio Guide - 2026-06-02
+# Portfolio Refresh - August 29, 2026
 
-## Release Scope
+## Scope
 
-This release refreshes `lhlizdabezt/HCMUS-DTVT-BaoCao-Templates` for professional portfolio review. It updates the public README, reviewer card, evidence map, contact links, FAQ, local inspection guide, topic guidance, and English release notes.
+This tagged snapshot replaces generic portfolio wording with a short evidence map for the supplied Word forms, Typst reference PDF, and spreadsheet examples.
 
-## What Changed
+## Included
 
-- Added a complete English reviewer guide aligned with HR, seminar, and engineering review expectations.
-- Added or refreshed `assets/reviewer-card.svg` with ASCII-safe English text and no moving dotted or curved connector lines.
-- Added structured instructions for review, local inspection, professional boundaries, release usage, and FAQ handling.
-- Standardized public contact links for GitHub, LinkedIn, Facebook, Instagram, YouTube, TikTok, email, and phone.
-- Clarified that public claims are limited to repository-backed evidence.
+- Tagged source archive containing every tracked document and subfolder.
+- `Typst Guide.pdf` and the checked `hcmus-template-motion.gif` release assets.
+- English README instructions that keep original filenames and source-language academic material intact.
 
-## Reviewer Notes
+## Boundary
 
-- Portfolio track: Academic report templates, Typst assets, Word-format guidance, and reusable documentation patterns.
-- Primary stack: Typst, Academic report structure, Word-format notes, Template packaging, Documentation QA, HCMUS ECE context.
-- Recommended topics: hcmus, typst, report-template, academic-writing, electronics, telecommunications, technical-writing, documentation, word-template, template.
-- Public language: English (United States).
-- Visual rule: no moving dotted paths, curved connector lines, or text placed behind moving line graphics.
-
-## Verification Checklist
-
-- README headings, captions, labels, and tables are in English.
-- SVG reviewer card uses ASCII-safe English text.
-- Visual evidence is linked from repository-local assets when available.
-- Release page can be used as a stable public review snapshot.
-- Repository topics and description should match the professional summary in this release.
+The pack is reference material and does not replace a current faculty brief, supervisor instruction, or original licensing terms.
