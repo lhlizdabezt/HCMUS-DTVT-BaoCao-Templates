@@ -23,11 +23,12 @@ Bundled third-party material remains under its original copyright:
     Faculty of Electronics & Telecommunications, HCMUS (VNUHCM). Mirrored
     here strictly for internal academic reference of HCMUS students.
 
-  * `HuongDanSoanBai/Typst Guide.pdf` — copyright of the Typst maintainers,
-    distributed under the Apache License 2.0. See https://github.com/typst/typst
-    for the upstream source and full license text.
+  * `HuongDanSoanBai/Typst Guide.pdf` — Laurenz Mädje, *Typst: A Programmable
+    Markup Language for Typesetting*, master's thesis, Technical University of
+    Berlin, 2022. The author's publication is at
+    https://laurmaedje.github.io/programmable-markup-language-for-typesetting.pdf.
 
-  * `XLSXThamKhao/BANG MÃ HH MOI 2025.xlsx` and `XLSXThamKhao/DATA BTP.xlsx` —
+  * `XLSXThamKhao/BANG_MA_HH_MOI_2025.xlsx` and `XLSXThamKhao/DATA_BTP.xlsx` —
     copyright of BTP Holdings. Provided exclusively as cross-reference data
     for the author's 2026 internship report and may NOT be redistributed
     commercially.

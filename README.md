@@ -12,10 +12,10 @@ Formatting references for Electronics and Telecommunications coursework at the U
 |---|---|---|
 | Graduation-report form | [`HuongDanSoanBai/Huong-dan-ve-khoa-luan-tot-nghiep_2022Mau-Bao-cao-KLTNUnicodeUpdate-8_2023.doc`](HuongDanSoanBai/Huong-dan-ve-khoa-luan-tot-nghiep_2022Mau-Bao-cao-KLTNUnicodeUpdate-8_2023.doc) | Supplied Word-format reference for thesis-style work. |
 | Internship-report form | [`HuongDanSoanBai/Mau-bao-cao-thuc-tap-thuc-te2022-Unicode-Mau-3.doc`](HuongDanSoanBai/Mau-bao-cao-thuc-tap-thuc-te2022-Unicode-Mau-3.doc) | Supplied Word-format reference for internship reporting. |
-| Typst reference | [`HuongDanSoanBai/Typst Guide.pdf`](HuongDanSoanBai/Typst%20Guide.pdf) | 110-page typesetting reference retained with the supplied material. |
+| Typst reference | [*Typst: A Programmable Markup Language for Typesetting*](https://laurmaedje.github.io/programmable-markup-language-for-typesetting.pdf) | Laurenz Mädje's 2022 master's thesis at the Technical University of Berlin. Use the [Typst documentation](https://typst.app/docs/) for current syntax. |
 | Spreadsheet examples | [`XLSXThamKhao/`](XLSXThamKhao/) | Reference workbooks for tabular data and codes. |
 
-The archive keeps original filenames and source-language documents for citation. See the [license and third-party notices](LICENSE) for the terms that apply to each reference.
+The repository keeps original filenames and source-language documents for citation. See the [license and third-party notices](LICENSE) for the terms that apply to each reference.
 
 ## Recommended workflow
 
@@ -40,7 +40,7 @@ The archive keeps original filenames and source-language documents for citation.
 
 ## Release
 
-The [August 2026 archive release](https://github.com/lhlizdabezt/HCMUS-DTVT-BaoCao-Templates/releases/tag/portfolio-refresh-2026-08-29) preserves the previous materials snapshot. The current checklist is maintained in this README.
+Download the [current submission checklist](https://github.com/lhlizdabezt/HCMUS-DTVT-BaoCao-Templates/releases/latest/download/HCMUS-Report-Submission-Checklist.zip) for a versioned copy of these instructions. The [August 2026 archive release](https://github.com/lhlizdabezt/HCMUS-DTVT-BaoCao-Templates/releases/tag/portfolio-refresh-2026-08-29) preserves the previous materials snapshot.
 
 ## Profile and contact
 

@@ -12,3 +12,6 @@
 *.jpg binary
 *.jpeg binary
 *.pptx binary
+
+/HuongDanSoanBai export-ignore
+/XLSXThamKhao export-ignore

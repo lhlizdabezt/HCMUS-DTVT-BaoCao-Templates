@@ -1,3 +1,3 @@
 # Report submission checklist
 
-The README now provides a document preparation and submission checklist and uses the static English review card. The August 2026 archive remains available under its existing tag.
+This release packages the document preparation and submission checklist and its static English review card. The checklist links to the author's copy of the 2022 Typst thesis and to current Typst documentation. Faculty forms and company workbooks remain in the prior materials archive.
