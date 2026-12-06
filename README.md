@@ -1,10 +1,10 @@
 # HCMUS Electronics and Telecommunications Report Reference Pack
 
 <p align="center">
-  <img src="assets/hcmus-template-motion.gif" alt="HCMUS report-reference pack visual" width="82%" />
+  <img src="assets/reviewer-card.svg" alt="Report-format references for HCMUS electronics and telecommunications coursework" width="760" />
 </p>
 
-This repository preserves the supplied report forms, a Typst reference, and spreadsheet examples used when preparing Electronics and Telecommunications coursework. It is a reference pack, not an official replacement for a faculty brief or supervisor instruction.
+Formatting references for Electronics and Telecommunications coursework at the University of Science, VNUHCM. Start with the current assignment brief to establish the required structure and submission format.
 
 ## Contents
 
@@ -15,7 +15,7 @@ This repository preserves the supplied report forms, a Typst reference, and spre
 | Typst reference | [`HuongDanSoanBai/Typst Guide.pdf`](HuongDanSoanBai/Typst%20Guide.pdf) | 110-page typesetting reference retained with the supplied material. |
 | Spreadsheet examples | [`XLSXThamKhao/`](XLSXThamKhao/) | Reference workbooks for tabular data and codes. |
 
-Original filenames and source-language documents are intentionally preserved for traceability. This English README is the public review guide; it does not translate, amend, or supersede the underlying faculty material.
+The archive keeps original filenames and source-language documents for citation. See the [license and third-party notices](LICENSE) for the terms that apply to each reference.
 
 ## Recommended workflow
 
@@ -23,7 +23,14 @@ Original filenames and source-language documents are intentionally preserved for
 2. Copy the closest supplied form before entering student, course, and project information.
 3. Preserve required headings, approval pages, captions, and signature fields unless the current brief states otherwise.
 4. Use the Typst guide only as a technical reference when a Typst workflow is permitted.
-5. Export a PDF and check page breaks, figure captions, table alignment, references, and final filename before submission.
+5. Export the PDF and check page breaks, caption numbering, table alignment, references, and the required filename.
+
+## Submission checklist
+
+- Match the cover page, course code, and author fields to the current brief.
+- Cite the source of each reproduced diagram, table, or dataset in its caption or the references.
+- Define equation symbols and display units in column headings and plot axes.
+- Open the final PDF and check Vietnamese characters, searchable text, and cross-references.
 
 ## Quality boundary
 
@@ -33,7 +40,7 @@ Original filenames and source-language documents are intentionally preserved for
 
 ## Release
 
-The [2026 portfolio refresh](https://github.com/lhlizdabezt/HCMUS-DTVT-BaoCao-Templates/releases/tag/portfolio-refresh-2026-08-29) provides a tagged source snapshot, the Typst reference PDF, and the checked visual asset. See [`RELEASE_NOTES.md`](RELEASE_NOTES.md) for the exact scope.
+The [August 2026 archive release](https://github.com/lhlizdabezt/HCMUS-DTVT-BaoCao-Templates/releases/tag/portfolio-refresh-2026-08-29) preserves the previous materials snapshot. The current checklist is maintained in this README.
 
 ## Profile and contact
 
